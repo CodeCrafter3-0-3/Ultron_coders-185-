@@ -28,7 +28,7 @@ export const StaySafeTips = () => {
             <div className="space-y-4">
                 {tips.map((tip) => (
                     <div key={tip.title} className="flex items-start gap-3">
-                        <div className="w-9 h-9 bg-purple-600/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <div className="w-9 h-9 bg-purple-600/10 rounded-lg flex items-center justify-center shrink-0">
                             <tip.icon className="w-4 h-4 text-purple-400" />
                         </div>
                         <div>
