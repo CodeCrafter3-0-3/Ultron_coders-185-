@@ -14,7 +14,7 @@ export const AIExplanation = () => {
                     and has an unusual structure with multiple subdomains which is commonly
                     used to trick users.
                 </p>
-                <div className="w-16 h-16 bg-purple-600/20 rounded-xl flex items-center justify-center flex-shrink-0">
+                <div className="w-16 h-16 bg-purple-600/20 rounded-xl flex items-center justify-center shrink-0">
                     <Bot className="w-8 h-8 text-purple-400" />
                 </div>
             </div>

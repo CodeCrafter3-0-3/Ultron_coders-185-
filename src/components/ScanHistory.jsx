@@ -63,7 +63,7 @@ export const ScanHistory = () => {
             <div className="space-y-3">
                 {history.map((item) => (
                     <div key={item.domain} className="flex items-center gap-3">
-                        <div className={`w-8 h-8 ${item.bgColor} rounded-full flex items-center justify-center flex-shrink-0`}>
+                        <div className={`w-8 h-8 ${item.bgColor} rounded-full flex items-center justify-center shrink-0`}>
                             <item.icon className={`w-4 h-4 ${item.color}`} />
                         </div>
                         <div className="flex-1 min-w-0">
@@ -73,7 +73,7 @@ export const ScanHistory = () => {
                                 <span className="text-gray-500"> • {item.score}</span>
                             </p>
                         </div>
-                        <span className="text-xs text-gray-500 flex-shrink-0">{item.time}</span>
+                        <span className="text-xs text-gray-500 shrink-0">{item.time}</span>
                     </div>
                 ))}
             </div>

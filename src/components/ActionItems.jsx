@@ -31,7 +31,7 @@ export const ActionItems = () => {
       <div className="grid grid-cols-3 gap-4">
         {actions.map((action) => (
           <div key={action.title} className="flex items-start gap-3">
-            <div className={`w-10 h-10 ${action.bgColor} rounded-full flex items-center justify-center flex-shrink-0`}>
+            <div className={`w-10 h-10 ${action.bgColor} rounded-full flex items-center justify-center shrink-0`}>
               <action.icon className={`w-5 h-5 ${action.color}`} />
             </div>
             <div>
